@@ -1,0 +1,16 @@
+node_modules
+dist
+analysis-output/
+.venv/
+reference-docs/
+*.log
+.DS_Store
+__pycache__/
+analysis-output_previous_*/
+.pytest_cache/
+# BIFoR site data: mostly "Open within the BIFoR team", and the 2025 soil file is over 100 MB
+BIFoR-data/
+Requested-datasets/
+*Requested-datasets*.zip
+# Word and PDF project documents are kept outside the code history
+docs/fyp-i/
