@@ -1,0 +1,10 @@
+node_modules
+dist
+analysis-output/
+.venv/
+reference-docs/
+*.log
+.DS_Store
+__pycache__/
+analysis-output_previous_*/
+.pytest_cache/
