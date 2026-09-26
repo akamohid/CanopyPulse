@@ -1,0 +1,10 @@
+numpy
+pandas
+opencv-python
+scipy
+tifffile
+matplotlib
+scikit-learn
+python-docx
+pdfplumber
+pillow
