@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CanopyPulse, BIFoR FACE canopy monitoring</title>
+  <meta name="description" content="Interactive dashboard of the CanopyPulse pipeline: hyperspectral canopy monitoring at the BIFoR FACE experiment (two cameras, 25 bands, 665-975 nm, January to June 2026).">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script>
+    // Apply the saved theme before first paint (no flash). Values: "light" | "dark"; absent = follow the OS.
+    try { var t = localStorage.getItem("cp-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="%CSS%">
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>This dashboard needs JavaScript.</noscript>
+  <script type="module" src="%JS%" data-build="%BUILD%"></script>
+</body>
+</html>

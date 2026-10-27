@@ -1,0 +1,27 @@
+{
+  "name": "canopypulse-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CanopyPulse: interactive dashboard for hyperspectral canopy monitoring at the BIFoR FACE site.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --serve",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "typecheck": "tsc --noEmit",
+    "data": "python tools/prepare_data.py"
+  },
+  "dependencies": {
+    "d3": "7.9.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/d3": "7.4.3",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3"
+  },
+  "engines": { "node": ">=20" }
+}
