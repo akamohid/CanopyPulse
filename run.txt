@@ -1,0 +1,16 @@
+Open PowerShell in this folder (the one with run_all.ps1) and run this ONE line.
+Change the path in quotes if your dataset (the folder holding "Dataset 245" and "Dataset 246") is elsewhere.
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run_all.ps1 -DataDir "D:\# Mohid-FYP\Dataset" -Fresh
+
+-Fresh reruns EVERY step from scratch: a new .venv and packages, the whole pipeline on every image, every analysis
+for all 36 indices (LSTM included), new dashboard data, a clean npm install and npm run build.
+Earlier results are not deleted: they are moved to analysis-output_previous_<date_time> (delete it when you are done).
+
+If the run stops part-way (power cut, closed window...), run the line again WITHOUT -Fresh: it continues where it stopped.
+
+To look at the result afterwards:  npm run preview   (then open http://localhost:4173/)
+
+Optional extras on the same line:
+  -SkipLstm     leave out the LSTM runs (much faster)
+  -Workers 6    more CPU workers for reading images
