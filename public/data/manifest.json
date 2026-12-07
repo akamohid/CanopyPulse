@@ -1,0 +1,265 @@
+{
+ "generated": "2026-12-07T10:44Z",
+ "files": {
+  "inventory.json": {
+   "provenance": "result",
+   "source": "inventory_v2.csv",
+   "bytes": 3015
+  },
+  "daily.json": {
+   "provenance": "result",
+   "source": "daily_summary.csv",
+   "bytes": 71082
+  },
+  "camera_shift.json": {
+   "provenance": "result",
+   "source": "camera_shift.csv",
+   "bytes": 32687
+  },
+  "qc_checks.json": {
+   "provenance": "result",
+   "source": "check_8bit.csv, verify_cubes.csv",
+   "bytes": 1335
+  },
+  "tiles.json": {
+   "provenance": "result",
+   "source": "tile_qc.csv, roi_<camera>.csv",
+   "bytes": 21304
+  },
+  "indices/CIre.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 391355
+  },
+  "indices/MTCI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 323535
+  },
+  "indices/NDRE.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 407224
+  },
+  "indices/IRECI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 438371
+  },
+  "indices/S2REP.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 322901
+  },
+  "indices/REP_LE.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 322897
+  },
+  "indices/REP_extrap.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 322924
+  },
+  "indices/Maccioni.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 303740
+  },
+  "indices/SR705.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 288303
+  },
+  "indices/ND705.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 405136
+  },
+  "indices/VOG1.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 289170
+  },
+  "indices/VOG2.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 419530
+  },
+  "indices/NDI_704_665.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 426121
+  },
+  "indices/REAI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 467449
+  },
+  "indices/Rededge_dr.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 467455
+  },
+  "indices/NDVI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 420103
+  },
+  "indices/NIRv.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 448403
+  },
+  "indices/kNDVI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 440068
+  },
+  "indices/EVI2.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 426829
+  },
+  "indices/FCVI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 448193
+  },
+  "indices/SCCCI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 277509
+  },
+  "indices/R755.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 319157
+  },
+  "indices/R936.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 319662
+  },
+  "indices/RVI_SR.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 292428
+  },
+  "indices/RDVI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 425489
+  },
+  "indices/TTVI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 300070
+  },
+  "indices/NAOC.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 371504
+  },
+  "indices/ISI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 417101
+  },
+  "indices/RVSI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 434016
+  },
+  "indices/REDSI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 308213
+  },
+  "indices/MRESRI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 364206
+  },
+  "indices/WI_WBI.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 288086
+  },
+  "indices/Ctr2.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 296915
+  },
+  "indices/Ctr4.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 299528
+  },
+  "indices/Ctr5.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 296760
+  },
+  "indices/NDI45.json": {
+   "provenance": "result",
+   "source": "indices_daily.csv, indices_daily_adj.csv",
+   "bytes": 405136
+  },
+  "spectra.json": {
+   "provenance": "result",
+   "source": "spectra_daily.csv",
+   "bytes": 49920
+  },
+  "phenology.json": {
+   "provenance": "result",
+   "source": "tile_phenology*.csv, gp_onset_*.csv, factor_summary_*.csv, tile_factor_zones_*.csv",
+   "bytes": 1602731
+  },
+  "factor_curves.json": {
+   "provenance": "result",
+   "source": "advanced_ts.analyse on indices_daily(_adj).csv",
+   "bytes": 1299981
+  },
+  "elevation.json": {
+   "provenance": "result",
+   "source": "elevation_summary.csv, elevation_response.csv",
+   "bytes": 102578
+  },
+  "models.json": {
+   "provenance": "result",
+   "source": "lstm_all_results.csv (runs), lstm_results_*.csv (ablation), forecast_eval_*.csv",
+   "bytes": 386093
+  },
+  "sample_frames.json": {
+   "provenance": "sample",
+   "source": "single raw frames from the dataset",
+   "bytes": 1180
+  },
+  "catalog.json": {
+   "provenance": "reference",
+   "source": "BIFOR_Final_Indices_Reference.docx",
+   "bytes": 22748
+  },
+  "literature.json": {
+   "provenance": "reference",
+   "source": "remote_sensing_literature.pdf, vegetation_literature_review.pdf",
+   "bytes": 44252
+  },
+  "groundtruth.json": {
+   "provenance": "reference",
+   "source": "BIFoR_Ground_Truth.docx",
+   "bytes": 13242
+  },
+  "overview.json": {
+   "provenance": "result",
+   "source": "inventory_v2.csv, tile_qc.csv, spectra_all.csv, analysis_frames.csv",
+   "bytes": 2654
+  },
+  "litreview.json": {
+   "provenance": "reference",
+   "source": "CanopyPulse_Literature_Review.docx",
+   "bytes": 33348
+  }
+ }
+}
