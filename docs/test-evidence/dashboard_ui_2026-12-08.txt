@@ -1,0 +1,45 @@
+01 PASS  dark theme sets data-theme
+02 PASS  dark body bg rgb(11, 17, 13)
+03 PASS  theme persists after reload
+04 PASS  light theme
+05 PASS  line tooltip appears
+06 PASS  table view renders rows
+07 PASS  route to indices
+08 PASS  search filters list
+09 PASS  select NDRE updates URL
+10 PASS  detail shows NDRE
+11 PASS  tile lines drawn
+12 PASS  brush zoom shows range text
+13 PASS  unreliable filter with search NDRE -> 0 items
+14 PASS  unreliable count = 9
+15 PASS  tilemap tiles
+16 PASS  tile selected -> series chart
+17 PASS  player advances 27 Apr->1 May
+18 PASS  zones legend
+19 PASS  onset tab table
+20 PASS  illum tab Response curve
+21 PASS  illum tab Variance explained
+22 PASS  illum tab Noise removed
+23 PASS  illum tab Effect on the spring rise
+24 PASS  cube click -> spectrum
+25 PASS  frame switch loads
+26 PASS  run switch
+27 PASS  models tab By index
+28 PASS  models tab Does dense input help?
+29 PASS  models tab All models compared
+30 PASS  diff matrix
+31 PASS  csv upload plots
+32 PASS  lit show all 15->81
+33 PASS  gt expands
+34 PASS  tabs ['Study library', 'Ground truth', 'Methods in the literature']
+35 PASS  stage switch
+36 PASS  sidebar collapses
+37 PASS  collapsed width 72
+38 PASS  collapse persists
+39 PASS  sidebar expands
+40 PASS  not found page
+41 PASS  mobile drawer opens
+42 PASS  drawer closes on navigate
+43 PASS  no request leaves the site (privacy)
+console errors: none
+43 of 43 checks passed
