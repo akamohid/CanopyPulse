@@ -1,0 +1,115 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- Canopy\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: Canopy
+collecting ... collected 61 items
+
+tests/test_analysis_models.py::test_solar_elevation_reference_values PASSED [  1%]
+tests/test_analysis_models.py::test_moran_detects_clustered_and_rejects_random_pattern PASSED [  3%]
+tests/test_analysis_models.py::test_holt_extrapolates_linear_trend PASSED [  4%]
+tests/test_analysis_models.py::test_make_windows_shapes_and_targets PASSED [  6%]
+tests/test_analysis_models.py::test_gp_fit_tracks_smooth_curve PASSED    [  8%]
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak PASSED [  9%]
+tests/test_bifor_data.py::test_ut21_clear_sky_par_shape PASSED           [ 11%]
+tests/test_bifor_data.py::test_ut22_daily_drivers_accumulate_and_reset PASSED [ 13%]
+tests/test_bifor_data.py::test_ut23_clock_check_detects_utc_and_local_time PASSED [ 14%]
+tests/test_bifor_data.py::test_ut24_hinge_fit_recovers_break PASSED      [ 16%]
+tests/test_bifor_data.py::test_ut25_transpiration_onset_on_dry_days_only PASSED [ 18%]
+tests/test_bifor_data.py::test_ut26_weather_adjust_removes_sky_noise_keeps_season PASSED [ 19%]
+tests/test_bifor_data.py::test_ut27_dry_spell_detection PASSED           [ 21%]
+tests/test_bifor_data.py::test_ut28_paired_trait_difference_from_2017 PASSED [ 22%]
+tests/test_bifor_data.py::test_ut29_baci_recovers_step PASSED            [ 24%]
+tests/test_bifor_data.py::test_ut30_multimodal_windows_and_gain PASSED   [ 26%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_contrast.json] PASSED [ 27%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_multimodal.json] PASSED [ 29%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_onset.json] PASSED [ 31%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_site.json] PASSED [ 32%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_stress.json] PASSED [ 34%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_traits.json] PASSED [ 36%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[bifor_wadj.json] PASSED [ 37%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[camera_shift.json] PASSED [ 39%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[catalog.json] PASSED [ 40%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[daily.json] PASSED [ 42%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[elevation.json] PASSED [ 44%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[factor_curves.json] PASSED [ 45%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[groundtruth.json] PASSED [ 47%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[inventory.json] PASSED [ 49%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[literature.json] PASSED [ 50%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[litreview.json] PASSED [ 52%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[manifest.json] PASSED [ 54%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[models.json] PASSED [ 55%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[overview.json] PASSED [ 57%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[phenology.json] PASSED [ 59%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[qc_checks.json] PASSED [ 60%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[sample_frames.json] PASSED [ 62%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[spectra.json] PASSED [ 63%]
+tests/test_dashboard_data.py::test_every_file_has_provenance_envelope[tiles.json] PASSED [ 65%]
+tests/test_dashboard_data.py::test_inventory_counts_add_up PASSED        [ 67%]
+tests/test_dashboard_data.py::test_all_36_indices_and_tile_counts PASSED [ 68%]
+tests/test_dashboard_data.py::test_model_runs_cover_every_index_camera_cut_and_horizon PASSED [ 70%]
+tests/test_dashboard_data.py::test_gp_onset_intervals_are_ordered PASSED [ 72%]
+tests/test_dashboard_data.py::test_published_text_uses_plain_punctuation PASSED [ 73%]
+tests/test_pipeline_core.py::test_mosaic_to_cube_shape_and_band_order PASSED [ 75%]
+tests/test_pipeline_core.py::test_bit_depth_detection[arr0-expected0] PASSED [ 77%]
+tests/test_pipeline_core.py::test_bit_depth_detection[arr1-expected1] PASSED [ 78%]
+tests/test_pipeline_core.py::test_bit_depth_detection[arr2-expected2] PASSED [ 80%]
+tests/test_pipeline_core.py::test_unshift_recovers_counts PASSED         [ 81%]
+tests/test_pipeline_core.py::test_classify_by_content_not_name PASSED    [ 83%]
+tests/test_pipeline_core.py::test_parse_name_and_camera_folder PASSED    [ 85%]
+tests/test_pipeline_core.py::test_load_spectral_raw_cube_and_8bit_agree PASSED [ 86%]
+tests/test_pipeline_core.py::test_mosaic_pattern_separates_mosaic_from_plain_picture PASSED [ 88%]
+tests/test_pipeline_core.py::test_calibrate_white_reference_gives_its_reflectance PASSED [ 90%]
+tests/test_pipeline_core.py::test_indices_on_flat_spectrum PASSED        [ 91%]
+tests/test_pipeline_core.py::test_indices_match_hand_formulas_on_vegetation_like_spectrum PASSED [ 93%]
+tests/test_pipeline_core.py::test_relative_mode_makes_reference_period_flat PASSED [ 95%]
+tests/test_pipeline_core.py::test_hockey_stick_finds_planted_onset PASSED [ 96%]
+tests/test_pipeline_core.py::test_measure_shift_recovers_known_offset PASSED [ 98%]
+tests/test_pipeline_core.py::test_tiles_avoid_dark_structures PASSED     [100%]
+
+============================== warnings summary ===============================
+tests/test_analysis_models.py::test_solar_elevation_reference_values
+tests/test_analysis_models.py::test_solar_elevation_reference_values
+tests/test_analysis_models.py::test_solar_elevation_reference_values
+  Canopy\pipeline\intraday_ts.py:31: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+    ts = pd.DatetimeIndex(ts); doy = ts.dayofyear.to_numpy(float); hr = (ts.hour + ts.minute / 60 + ts.second / 3600).to_numpy(float)
+
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak
+tests/test_bifor_data.py::test_ut22_daily_drivers_accumulate_and_reset
+tests/test_bifor_data.py::test_ut22_daily_drivers_accumulate_and_reset
+  Canopy\pipeline\bifor_data.py:46: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+    doy = ts.dayofyear.to_numpy(float)
+
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak
+tests/test_bifor_data.py::test_ut20_solar_noon_matches_elevation_peak
+tests/test_bifor_data.py::test_ut23_clock_check_detects_utc_and_local_time
+tests/test_bifor_data.py::test_ut23_clock_check_detects_utc_and_local_time
+tests/test_bifor_data.py::test_ut23_clock_check_detects_utc_and_local_time
+  Canopy\pipeline\bifor_data.py:61: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+    doy = pd.DatetimeIndex(days).dayofyear.to_numpy(float)
+
+tests/test_bifor_data.py::test_ut22_daily_drivers_accumulate_and_reset
+  Canopy\tests\test_bifor_data.py:13: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+    doy = t.dayofyear.to_numpy()
+
+tests/test_bifor_data.py::test_ut22_daily_drivers_accumulate_and_reset
+  Canopy\pipeline\bifor_data.py:77: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+    doy = pd.DatetimeIndex(days).dayofyear.to_numpy(float)
+
+tests/test_bifor_data.py::test_ut25_transpiration_onset_on_dry_days_only
+  Canopy\tests\test_bifor_data.py:76: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+    doy = days.dayofyear.to_numpy()
+
+tests/test_bifor_data.py::test_ut25_transpiration_onset_on_dry_days_only
+  Canopy\pipeline\bifor_data.py:276: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+    t = g["day"].dt.dayofyear.to_numpy(float); y = g["drawdown"].to_numpy(float)
+
+tests/test_bifor_data.py::test_ut25_transpiration_onset_on_dry_days_only
+tests/test_bifor_data.py::test_ut25_transpiration_onset_on_dry_days_only
+  Canopy\pipeline\bifor_data.py:277: Pandas4Warning: Timestamp.dayofyear is deprecated and will be removed in a future version. Use Timestamp.day_of_year instead.
+    lo = pd.Timestamp(f"{yr}-{search[0]}").dayofyear; hi = pd.Timestamp(f"{yr}-{search[1]}").dayofyear
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 61 passed, 20 warnings in 4.49s =======================
