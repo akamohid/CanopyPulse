@@ -1,0 +1,60 @@
+01 PASS  dark theme sets data-theme
+02 PASS  dark body bg rgb(11, 17, 13)
+03 PASS  theme persists after reload
+04 PASS  light theme
+05 PASS  line tooltip appears
+06 PASS  table view renders rows
+07 PASS  route to indices
+08 PASS  search filters list
+09 PASS  select NDRE updates URL
+10 PASS  detail shows NDRE
+11 PASS  tile lines drawn
+12 PASS  brush zoom shows range text
+13 PASS  unreliable filter with search NDRE -> 0 items
+14 PASS  unreliable count = 9
+15 PASS  tilemap tiles
+16 PASS  tile selected -> series chart
+17 PASS  player advances 27 Apr->1 May
+18 PASS  zones legend
+19 PASS  onset tab table
+20 PASS  illum tab Response curve
+21 PASS  illum tab Variance explained
+22 PASS  illum tab Noise removed
+23 PASS  illum tab Effect on the spring rise
+24 PASS  cube click -> spectrum
+25 PASS  index image is in colour (93% coloured pixels)
+26 PASS  hover reads the index value
+27 PASS  colour composite mode
+28 PASS  frame switch loads
+29 PASS  gallery draws 14 trusted indices
+30 PASS  gallery opens the index in the viewer
+31 PASS  season strip draws every frame of the camera
+32 PASS  run switch
+33 PASS  models tab By index
+34 PASS  models tab Does dense input help?
+35 PASS  models tab All models compared
+36 PASS  diff matrix
+37 PASS  csv upload plots
+38 PASS  lit show all 15->81
+39 PASS  gt expands
+40 PASS  tabs ['Study library', 'Ground truth', 'Methods in the literature']
+41 PASS  stage switch
+42 PASS  sidebar collapses
+43 PASS  collapsed width 72
+44 PASS  collapse persists
+45 PASS  sidebar expands
+46 PASS  weather page renders charts
+47 PASS  water page renders charts
+48 PASS  stress page renders charts
+49 PASS  traits page renders charts
+50 PASS  contrast page renders charts
+51 PASS  weather-adjusted page renders charts
+52 PASS  multimodal page renders charts
+53 PASS  stress map draws tiles
+54 PASS  soil tab shows six arrays
+55 PASS  not found page
+56 PASS  mobile drawer opens
+57 PASS  drawer closes on navigate
+58 PASS  no request leaves the site (privacy)
+console errors: none
+58 of 58 checks passed
